@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog | Siddharth Kadbhane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .page-hero{min-height:48vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px 60px;background:linear-gradient(135deg,var(--dark),var(--dark3));position:relative;}
+    .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(91,124,250,0.08),transparent 70%);}
+    .page-hero-content{position:relative;z-index:1;}
+    .page-hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:900;margin-bottom:16px;}
+    .page-hero p{color:var(--muted);font-size:1.1rem;}
+    .blog-page{padding:80px 60px;max-width:1100px;margin:0 auto;}
+    .blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:32px;margin-top:48px;}
+    .blog-card{background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden;transition:var(--transition);cursor:pointer;}
+    .blog-card:hover{transform:translateY(-8px);border-color:rgba(212,168,67,0.3);box-shadow:0 30px 60px rgba(0,0,0,0.4);}
+    .blog-img{height:200px;background:linear-gradient(135deg,var(--dark3),var(--dark2));display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative;overflow:hidden;}
+    .blog-img-gradient{position:absolute;inset:0;opacity:0.5;}
+    .blog-body{padding:28px;}
+    .blog-meta{display:flex;gap:12px;align-items:center;margin-bottom:12px;}
+    .blog-cat{font-size:0.75rem;background:rgba(212,168,67,0.1);border:1px solid rgba(212,168,67,0.2);color:var(--gold);padding:3px 12px;border-radius:999px;}
+    .blog-date{font-size:0.78rem;color:var(--muted);}
+    .blog-body h3{font-size:1.1rem;font-weight:700;margin-bottom:8px;line-height:1.4;}
+    .blog-body p{color:var(--muted);font-size:0.9rem;line-height:1.65;margin-bottom:16px;}
+    .blog-read{color:var(--gold);font-size:0.85rem;font-weight:600;}
+    .newsletter{margin-top:80px;background:var(--card);border:1px solid var(--border);border-radius:24px;padding:48px;text-align:center;}
+    .newsletter h2{font-size:1.8rem;font-weight:800;margin-bottom:8px;}
+    .newsletter p{color:var(--muted);margin-bottom:28px;}
+    .newsletter-form{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+    .newsletter-form input{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:999px;padding:13px 24px;color:var(--text);font-family:'Outfit',sans-serif;font-size:0.95rem;outline:none;min-width:280px;transition:border-color 0.3s;}
+    .newsletter-form input:focus{border-color:var(--gold);}
+    @media(max-width:768px){.blog-page{padding:60px 24px;}.newsletter-form input{min-width:100%;}.newsletter-form{flex-direction:column;align-items:center;}}
+  </style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-logo"><a href="../index.html">SK<span class="dot">.</span></a></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html" class="nav-link">Home</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="skills.html" class="nav-link">Skills</a></li>
+    <li><a href="projects.html" class="nav-link">Projects</a></li>
+    <li><a href="experience.html" class="nav-link">Experience</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+  </ul>
+  <a href="contact.html" class="btn-hire">Hire Me</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-content">
+    <div class="section-label reveal">Thoughts & Insights</div>
+    <h1 class="reveal">The <em>Blog</em></h1>
+    <p class="reveal">Articles on web development, design, career growth, and the technology I love.</p>
+  </div>
+</section>
+
+<div class="blog-page">
+  <div class="blog-grid">
+    <div class="blog-card reveal">
+      <div class="blog-img">🌐<div class="blog-img-gradient" style="background:linear-gradient(135deg,#1a2a4a,#0d1120);"></div></div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Web Dev</span><span class="blog-date">April 2025</span></div>
+        <h3>Building Cinematic Websites with Pure CSS Animations</h3>
+        <p>Learn how to create stunning, film-like visual effects using only CSS — no libraries required. We explore keyframe animations, custom properties, and more.</p>
+        <span class="blog-read">Read Article →</span>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-img">⚡<div class="blog-img-gradient" style="background:linear-gradient(135deg,#1a3a2a,#0d1a10);"></div></div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">JavaScript</span><span class="blog-date">March 2025</span></div>
+        <h3>Mastering the Intersection Observer API for Scroll Animations</h3>
+        <p>The IntersectionObserver is one of JavaScript's most powerful tools for creating performant, non-janky scroll effects. Here's how to use it like a pro.</p>
+        <span class="blog-read">Read Article →</span>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-img">🤖<div class="blog-img-gradient" style="background:linear-gradient(135deg,#2a1a3a,#100d20);"></div></div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">AI/ML</span><span class="blog-date">February 2025</span></div>
+        <h3>Getting Started with Machine Learning as a Web Developer</h3>
+        <p>You don't need a math PhD to start using ML. This guide walks through beginner-friendly tools, resources, and mini-projects to get you started today.</p>
+        <span class="blog-read">Read Article →</span>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-img">🎨<div class="blog-img-gradient" style="background:linear-gradient(135deg,#3a2a1a,#201a0d);"></div></div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Design</span><span class="blog-date">January 2025</span></div>
+        <h3>The Art of Glassmorphism: Creating Depth in UI Design</h3>
+        <p>Glassmorphism is more than a trend — it's a technique for creating visual hierarchy and depth. Learn the CSS properties that make it work beautifully.</p>
+        <span class="blog-read">Read Article →</span>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-img">🚀<div class="blog-img-gradient" style="background:linear-gradient(135deg,#1a3a3a,#0d2020);"></div></div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Career</span><span class="blog-date">December 2024</span></div>
+        <h3>From Zero to Developer: My Self-Taught Journey</h3>
+        <p>I started coding with zero experience, no CS degree, and just a laptop. Here's the honest story of how I learned to code and built my first real projects.</p>
+        <span class="blog-read">Read Article →</span>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-img">🛠️<div class="blog-img-gradient" style="background:linear-gradient(135deg,#3a1a2a,#200d18);"></div></div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Tools</span><span class="blog-date">November 2024</span></div>
+        <h3>10 VS Code Extensions Every Developer Should Install</h3>
+        <p>Boost your productivity with these essential Visual Studio Code extensions. From linting to Git integration to AI assistance — your IDE just got a lot smarter.</p>
+        <span class="blog-read">Read Article →</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="newsletter reveal">
+    <h2>Stay <em>Updated</em></h2>
+    <p>Subscribe to get the latest articles, tutorials, and insights delivered to your inbox.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Enter your email address…"/>
+      <button class="btn-primary" onclick="alert('Thanks for subscribing! 🎉')">Subscribe →</button>
+    </div>
+  </div>
+</div>
+
+<footer class="footer"><div class="footer-inner"><div class="footer-logo">SK<span class="dot">.</span></div><p class="footer-copy">© 2025 Siddharth Kadbhane</p><div class="footer-links"><a href="../index.html">Home</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div></div></footer>
+<script src="../script.js"></script>
+</body>
+</html>

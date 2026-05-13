@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Siddharth Kadbhane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .page-hero{min-height:45vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px 60px;background:linear-gradient(135deg,var(--dark),var(--dark3));position:relative;}
+    .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(212,168,67,0.07),transparent 70%);}
+    .page-hero-content{position:relative;z-index:1;}
+    .page-hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:900;margin-bottom:16px;}
+    .page-hero p{color:var(--muted);font-size:1.1rem;}
+    .contact-page{padding:80px 60px;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start;}
+    .contact-info h2{font-size:1.5rem;font-weight:800;margin-bottom:8px;}
+    .contact-info p{color:var(--muted);line-height:1.75;margin-bottom:36px;}
+    .contact-item{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px;}
+    .contact-icon{width:48px;height:48px;border-radius:14px;background:rgba(212,168,67,0.1);border:1px solid rgba(212,168,67,0.2);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;}
+    .contact-label{font-size:0.78rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px;}
+    .contact-val{font-weight:600;font-size:0.95rem;}
+    .contact-val a{color:var(--gold);}
+    .contact-form{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:40px;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    .form-group{margin-bottom:20px;}
+    .form-group label{display:block;font-size:0.82rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+    .form-group input,.form-group textarea,.form-group select{width:100%;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:12px;padding:14px 18px;color:var(--text);font-family:'Outfit',sans-serif;font-size:0.95rem;transition:border-color 0.3s,box-shadow 0.3s;outline:none;}
+    .form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,168,67,0.1);}
+    .form-group textarea{resize:vertical;min-height:140px;}
+    .form-group select option{background:var(--dark);}
+    .form-submit{width:100%;padding:16px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#000;font-family:'Outfit',sans-serif;font-weight:700;font-size:1rem;border:none;border-radius:999px;cursor:none;transition:var(--transition);}
+    .form-submit:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(212,168,67,0.4);}
+    .success-msg{display:none;text-align:center;padding:20px;color:#4ade80;font-weight:600;}
+    @media(max-width:900px){.contact-page{grid-template-columns:1fr;padding:60px 24px;}.form-row{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-logo"><a href="../index.html">SK<span class="dot">.</span></a></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html" class="nav-link">Home</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="skills.html" class="nav-link">Skills</a></li>
+    <li><a href="projects.html" class="nav-link">Projects</a></li>
+    <li><a href="experience.html" class="nav-link">Experience</a></li>
+    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+  </ul>
+  <a href="contact.html" class="btn-hire">Hire Me</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-content">
+    <div class="section-label reveal">Let's Talk</div>
+    <h1 class="reveal">Get In <em>Touch</em></h1>
+    <p class="reveal">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+  </div>
+</section>
+
+<div class="contact-page">
+  <div class="contact-info">
+    <div class="section-label reveal">Contact Info</div>
+    <h2 class="reveal">Let's Build<br><em>Something Great</em></h2>
+    <p class="reveal">I'm currently open to freelance projects, full-time opportunities, and interesting collaborations. Drop me a message — I respond within 24 hours!</p>
+    <div class="contact-item reveal">
+      <div class="contact-icon">📧</div>
+      <div><div class="contact-label">Email</div><div class="contact-val"><a href="mailto:siddharth@example.com">siddharth@example.com</a></div></div>
+    </div>
+    <div class="contact-item reveal">
+      <div class="contact-icon">💼</div>
+      <div><div class="contact-label">LinkedIn</div><div class="contact-val"><a href="https://linkedin.com/in/siddharth-kadbhane-679809303" target="_blank">siddharth-kadbhane</a></div></div>
+    </div>
+    <div class="contact-item reveal">
+      <div class="contact-icon">🐙</div>
+      <div><div class="contact-label">GitHub</div><div class="contact-val"><a href="https://github.com" target="_blank">github.com/siddharth</a></div></div>
+    </div>
+    <div class="contact-item reveal">
+      <div class="contact-icon">📍</div>
+      <div><div class="contact-label">Location</div><div class="contact-val">Maharashtra, India</div></div>
+    </div>
+    <div class="social-links reveal" style="margin-top:40px;">
+      <a href="https://linkedin.com/in/siddharth-kadbhane-679809303" target="_blank" class="social-btn">LinkedIn</a>
+      <a href="https://github.com" target="_blank" class="social-btn">GitHub</a>
+    </div>
+  </div>
+
+  <div class="contact-form reveal">
+    <h3 style="font-size:1.3rem;font-weight:800;margin-bottom:8px;">Send a Message</h3>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:28px;">Fill out the form below and I'll get back to you shortly.</p>
+    <form id="contactForm" onsubmit="submitForm(event)">
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input type="text" id="fname" placeholder="Siddharth" required/></div>
+        <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="Kadbhane" required/></div>
+      </div>
+      <div class="form-group"><label>Email Address</label><input type="email" id="email" placeholder="you@example.com" required/></div>
+      <div class="form-group"><label>Subject</label>
+        <select id="subject">
+          <option value="">Select a topic…</option>
+          <option>Freelance Project</option>
+          <option>Job Opportunity</option>
+          <option>Collaboration</option>
+          <option>General Inquiry</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Message</label><textarea id="message" placeholder="Tell me about your project or idea…" required></textarea></div>
+      <button type="submit" class="form-submit">Send Message →</button>
+      <div class="success-msg" id="successMsg">✅ Message sent! I'll get back to you soon.</div>
+    </form>
+  </div>
+</div>
+
+<footer class="footer"><div class="footer-inner"><div class="footer-logo">SK<span class="dot">.</span></div><p class="footer-copy">© 2025 Siddharth Kadbhane</p><div class="footer-links"><a href="../index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a></div></div></footer>
+<script src="../script.js"></script>
+<script>
+function submitForm(e) {
+  e.preventDefault();
+  const btn = document.querySelector('.form-submit');
+  btn.textContent = 'Sending…';
+  btn.disabled = true;
+  setTimeout(() => {
+    document.getElementById('contactForm').style.display = 'none';
+    const msg = document.getElementById('successMsg');
+    msg.style.display = 'block';
+  }, 1500);
+}
+</script>
+</body>
+</html>

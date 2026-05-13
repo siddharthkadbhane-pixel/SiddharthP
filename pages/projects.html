@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects | Siddharth Kadbhane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .page-hero{min-height:50vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;background:linear-gradient(135deg,var(--dark) 0%,var(--dark3) 100%);position:relative;}
+    .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(212,168,67,0.07),transparent 70%);}
+    .page-hero-content{position:relative;z-index:1;}
+    .page-hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:900;margin-bottom:16px;}
+    .page-hero p{color:var(--muted);font-size:1.1rem;max-width:600px;margin:0 auto;}
+    .filter-bar{display:flex;gap:12px;justify-content:center;padding:48px 24px 0;flex-wrap:wrap;}
+    .filter-btn{padding:10px 24px;border-radius:999px;border:1px solid var(--border);background:none;color:var(--muted);font-family:'Outfit',sans-serif;font-size:0.88rem;cursor:none;transition:var(--transition);}
+    .filter-btn.active,.filter-btn:hover{border-color:var(--gold);color:var(--gold);background:rgba(212,168,67,0.1);}
+    .projects-page{padding:60px 60px 100px;max-width:1200px;margin:0 auto;}
+    .proj-detail{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;padding:48px;background:var(--card);border:1px solid var(--border);border-radius:24px;margin-bottom:32px;transition:var(--transition);}
+    .proj-detail:hover{border-color:rgba(212,168,67,0.3);}
+    .proj-detail.featured{border-color:rgba(212,168,67,0.4);}
+    .proj-detail.reverse{direction:rtl;}
+    .proj-detail.reverse>*{direction:ltr;}
+    .proj-img-wrap{border-radius:16px;overflow:hidden;height:280px;}
+    .proj-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s;}
+    .proj-img-wrap:hover img{transform:scale(1.06);}
+    .proj-body h2{font-size:1.5rem;font-weight:800;margin-bottom:12px;}
+    .proj-body p{color:var(--muted);line-height:1.75;margin-bottom:20px;}
+    .proj-links{display:flex;gap:12px;flex-wrap:wrap;}
+    .proj-links a{padding:10px 24px;border-radius:999px;font-size:0.88rem;font-weight:600;transition:var(--transition);}
+    .proj-links a.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#000;}
+    .proj-links a.btn-outline{border:1px solid var(--border);color:var(--muted);}
+    .proj-links a.btn-outline:hover{border-color:var(--gold);color:var(--gold);}
+    @media(max-width:900px){.projects-page{padding:40px 24px 80px;}.proj-detail{grid-template-columns:1fr;padding:28px;}.proj-detail.reverse{direction:ltr;}.proj-img-wrap{height:200px;}}
+  </style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-logo"><a href="../index.html">SK<span class="dot">.</span></a></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html" class="nav-link">Home</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="skills.html" class="nav-link">Skills</a></li>
+    <li><a href="projects.html" class="nav-link active">Projects</a></li>
+    <li><a href="experience.html" class="nav-link">Experience</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+  </ul>
+  <a href="contact.html" class="btn-hire">Hire Me</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-content">
+    <div class="section-label reveal">Portfolio</div>
+    <h1 class="reveal">My <em>Projects</em></h1>
+    <p class="reveal">A curated selection of projects showcasing my skills, creativity, and passion for development.</p>
+  </div>
+</section>
+
+<div class="filter-bar">
+  <button class="filter-btn active" onclick="filterProjects('all',this)">All Projects</button>
+  <button class="filter-btn" onclick="filterProjects('web',this)">Web Dev</button>
+  <button class="filter-btn" onclick="filterProjects('backend',this)">Backend</button>
+  <button class="filter-btn" onclick="filterProjects('design',this)">Design</button>
+</div>
+
+<div class="projects-page">
+  <div class="proj-detail featured reveal" data-cat="backend web">
+    <div class="proj-img-wrap"><img src="../assets/hero_bg.png" alt="Weather App"/></div>
+    <div class="proj-body">
+      <div class="project-tags" style="margin-bottom:16px;"><span>Node.js</span><span>Express</span><span>OpenWeatherMap API</span><span>REST</span></div>
+      <h2>Weather Backend App</h2>
+      <p>A comprehensive weather backend built with Node.js and Express. Features include current weather conditions, 5-day forecasts, air quality index, geocoding, and a master endpoint returning all data at once. Integrated with OpenWeatherMap API for real-time data.</p>
+      <ul style="color:var(--muted);font-size:0.9rem;line-height:1.8;margin-bottom:20px;padding-left:20px;">
+        <li>Real-time weather data from OpenWeatherMap</li>
+        <li>Air Quality Index & pollution data</li>
+        <li>5-day hourly forecast endpoint</li>
+        <li>Geocoding & reverse geocoding</li>
+        <li>RESTful API design with error handling</li>
+      </ul>
+      <div class="proj-links">
+        <a href="https://github.com" target="_blank" class="btn-primary">View on GitHub</a>
+        <a href="#" class="btn-outline">Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="proj-detail reverse reveal" data-cat="web design">
+    <div class="proj-img-wrap"><img src="../assets/projects_bg.png" alt="Netflix Clone"/></div>
+    <div class="proj-body">
+      <div class="project-tags" style="margin-bottom:16px;"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TVMaze API</span></div>
+      <h2>Animated Netflix Clone</h2>
+      <p>A fully functional Netflix frontend clone featuring real-time data from the TVMaze API. Implements smooth hover-zoom animations, horizontal drag-to-scroll carousels, a dynamic hero banner, a dedicated movie details page, and interactive navbar features.</p>
+      <ul style="color:var(--muted);font-size:0.9rem;line-height:1.8;margin-bottom:20px;padding-left:20px;">
+        <li>Real-time TVMaze API integration</li>
+        <li>Drag-to-scroll carousels</li>
+        <li>Dynamic hero banner with auto-rotation</li>
+        <li>Search, notifications & profile menus</li>
+        <li>Fully responsive mobile design</li>
+      </ul>
+      <div class="proj-links">
+        <a href="https://github.com" target="_blank" class="btn-primary">View on GitHub</a>
+        <a href="#" class="btn-outline">Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="proj-detail reveal" data-cat="web design">
+    <div class="proj-img-wrap"><img src="../assets/contact_bg.png" alt="College Website"/></div>
+    <div class="proj-body">
+      <div class="project-tags" style="margin-bottom:16px;"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <h2>Interactive College Website</h2>
+      <p>A modern, highly interactive college landing page with dark theme, glassmorphism UI, custom AI-generated imagery, scroll-triggered animations, a custom trailing cursor animation, and a glowing animated viewport boundary.</p>
+      <ul style="color:var(--muted);font-size:0.9rem;line-height:1.8;margin-bottom:20px;padding-left:20px;">
+        <li>Glassmorphism UI with dark theme</li>
+        <li>Scroll-triggered animations</li>
+        <li>Custom cursor effects</li>
+        <li>AI-generated background imagery</li>
+        <li>Fully responsive layout</li>
+      </ul>
+      <div class="proj-links">
+        <a href="https://github.com" target="_blank" class="btn-primary">View on GitHub</a>
+        <a href="#" class="btn-outline">Live Demo</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer"><div class="footer-inner"><div class="footer-logo">SK<span class="dot">.</span></div><p class="footer-copy">© 2025 Siddharth Kadbhane</p><div class="footer-links"><a href="../index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div></footer>
+<script src="../script.js"></script>
+<script>
+function filterProjects(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.proj-detail').forEach(p => {
+    if (cat === 'all' || p.dataset.cat.includes(cat)) { p.style.display = ''; } else { p.style.display = 'none'; }
+  });
+}
+</script>
+</body>
+</html>

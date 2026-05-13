@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddharth Kadbhane | Portfolio</title>
+  <meta name="description" content="Cinematic portfolio of Siddharth Kadbhane — Developer, Creator & Innovator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SK<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="pages/about.html" class="nav-link">About</a></li>
+      <li><a href="pages/skills.html" class="nav-link">Skills</a></li>
+      <li><a href="pages/projects.html" class="nav-link">Projects</a></li>
+      <li><a href="pages/experience.html" class="nav-link">Experience</a></li>
+      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="pages/contact.html" class="btn-hire">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="hero-bg">
+      <canvas id="bg-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">Available for opportunities</div>
+      <h1 class="hero-title reveal">
+        <span class="line">Hi, I'm</span>
+        <span class="line name-gradient">Siddharth</span>
+        <span class="line italic-line">Kadbhane</span>
+      </h1>
+      <p class="hero-sub reveal">Developer · Creator · Problem Solver</p>
+      <p class="hero-desc reveal">Passionate about building beautiful digital experiences<br>and bringing ideas to life
+        through code.</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-scroll reveal">
+        <span>Scroll Down</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-ring"></div>
+      <img src="assets/photo2.jpg" alt="Siddharth Kadbhane" class="hero-portrait" />
+      <div class="photo-glow"></div>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat"><span class="stat-num" data-target="10">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">Technologies</span>
+      </div>
+      <div class="stat"><span class="stat-num" data-target="100">0</span><span class="stat-label">% Passion</span></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="section-label reveal">About Me</div>
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img src="assets/photo1.jpg" alt="Siddharth" class="about-img" />
+        <div class="about-img-deco"></div>
+        <div class="about-tag">📍 India</div>
+      </div>
+      <div class="about-text">
+        <h2 class="section-title reveal">Crafting <em>Digital</em><br>Experiences</h2>
+        <p class="about-desc reveal">I'm Siddharth Kadbhane, a passionate developer and creative technologist. I love
+          turning complex problems into simple, beautiful, and intuitive solutions.</p>
+        <p class="about-desc reveal">My journey in technology is driven by curiosity and a relentless desire to learn.
+          Whether it's building responsive web applications, exploring machine learning, or designing user interfaces —
+          I bring dedication to every project.</p>
+        <div class="about-info reveal">
+          <div class="info-row"><span class="info-label">Name</span><span class="info-val">Siddharth Kadbhane</span>
+          </div>
+          <div class="info-row"><span class="info-label">LinkedIn</span><a class="info-val link"
+              href="https://linkedin.com/in/siddharth-kadbhane-679809303" target="_blank">View Profile</a></div>
+          <div class="info-row"><span class="info-label">Status</span><span class="info-val avail">✦ Open to Work</span>
+          </div>
+          <div class="info-row"><span class="info-label">Focus</span><span class="info-val">Web Dev · AI/ML ·
+              Design</span></div>
+        </div>
+        <div class="about-cta reveal">
+          <a href="pages/about.html" class="btn-primary">Full Story</a>
+          <a href="assets/resume.pdf" download class="btn-outline">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-section reveal">
+    <div class="marquee">
+      <div class="marquee-content">
+        <span>Web Development <span class="star">✦</span> UI/UX Design <span class="star">✦</span> Frontend <span
+            class="star">✦</span> Backend <span class="star">✦</span> React.js <span class="star">✦</span> Node.js <span
+            class="star">✦</span> Python <span class="star">✦</span></span>
+        <span>Web Development <span class="star">✦</span> UI/UX Design <span class="star">✦</span> Frontend <span
+            class="star">✦</span> Backend <span class="star">✦</span> React.js <span class="star">✦</span> Node.js <span
+            class="star">✦</span> Python <span class="star">✦</span></span>
+        <span>Web Development <span class="star">✦</span> UI/UX Design <span class="star">✦</span> Frontend <span
+            class="star">✦</span> Backend <span class="star">✦</span> React.js <span class="star">✦</span> Node.js <span
+            class="star">✦</span> Python <span class="star">✦</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── QUOTE ── -->
+  <section class="quote-section">
+    <div class="quote-container reveal">
+      <div class="quote-icon">❝</div>
+      <h2 class="quote-text">Design is not just what it looks like and feels like. Design is how it <em>works</em>.</h2>
+      <p class="quote-author">— Steve Jobs</p>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills" id="skills">
+    <div class="skills-bg"><img src="assets/skills_bg.png" alt="" class="skills-bg-img" />
+      <div class="skills-overlay"></div>
+    </div>
+    <div class="section-label reveal">Technical Expertise</div>
+    <h2 class="section-title centered reveal">Skills &amp; <em>Technologies</em></h2>
+    <div class="skills-grid reveal">
+      <div class="skill-card" data-level="85">
+        <div class="skill-icon">🌐</div>
+        <h3>HTML / CSS</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="85"></div>
+        </div>
+        <span class="skill-pct">85%</span>
+      </div>
+      <div class="skill-card" data-level="78">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="78"></div>
+        </div>
+        <span class="skill-pct">78%</span>
+      </div>
+      <div class="skill-card" data-level="72">
+        <div class="skill-icon">🐍</div>
+        <h3>Python</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="72"></div>
+        </div>
+        <span class="skill-pct">72%</span>
+      </div>
+      <div class="skill-card" data-level="70">
+        <div class="skill-icon">⚛️</div>
+        <h3>React</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="70"></div>
+        </div>
+        <span class="skill-pct">70%</span>
+      </div>
+      <div class="skill-card" data-level="65">
+        <div class="skill-icon">🗄️</div>
+        <h3>Node.js</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="65"></div>
+        </div>
+        <span class="skill-pct">65%</span>
+      </div>
+      <div class="skill-card" data-level="60">
+        <div class="skill-icon">🤖</div>
+        <h3>Machine Learning</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="60"></div>
+        </div>
+        <span class="skill-pct">60%</span>
+      </div>
+      <div class="skill-card" data-level="75">
+        <div class="skill-icon">🎨</div>
+        <h3>UI/UX Design</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="75"></div>
+        </div>
+        <span class="skill-pct">75%</span>
+      </div>
+      <div class="skill-card" data-level="68">
+        <div class="skill-icon">🗃️</div>
+        <h3>SQL / Databases</h3>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="68"></div>
+        </div>
+        <span class="skill-pct">68%</span>
+      </div>
+    </div>
+    <div class="tech-tags reveal">
+      <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span>
+      <span class="tag">Figma</span><span class="tag">Linux</span><span class="tag">REST APIs</span>
+      <span class="tag">Firebase</span><span class="tag">Bootstrap</span>
+    </div>
+    <a href="pages/skills.html" class="btn-center reveal">Explore All Skills →</a>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="projects" id="projects">
+    <div class="section-label reveal">My Work</div>
+    <h2 class="section-title centered reveal">Featured <em>Projects</em></h2>
+    <div class="projects-grid">
+      <div class="project-card reveal" onclick="location.href='pages/projects.html'">
+        <div class="project-img-wrap">
+          <img src="assets/projects_bg.png" alt="Weather App" class="project-img" />
+          <div class="project-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span>Node.js</span><span>API</span><span>Express</span></div>
+          <h3>Weather Backend App</h3>
+          <p>Full-featured weather API with OpenWeatherMap integration — current weather, forecasts, air quality &
+            geocoding endpoints.</p>
+          <a href="pages/projects.html" class="project-link">View Details →</a>
+        </div>
+      </div>
+      <div class="project-card reveal featured" onclick="location.href='pages/projects.html'">
+        <div class="project-img-wrap">
+          <img src="assets/hero_bg.png" alt="Netflix Clone" class="project-img" />
+          <div class="project-overlay"><span>View Project →</span></div>
+          <div class="project-badge">Featured</div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>TVMaze API</span></div>
+          <h3>Animated Netflix Clone</h3>
+          <p>Fully functional Netflix frontend clone with real-time TVMaze API data, smooth animations, drag-to-scroll
+            carousels and hero banner.</p>
+          <a href="pages/projects.html" class="project-link">View Details →</a>
+        </div>
+      </div>
+      <div class="project-card reveal" onclick="location.href='pages/projects.html'">
+        <div class="project-img-wrap">
+          <img src="assets/contact_bg.png" alt="College Website" class="project-img" />
+          <div class="project-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <h3>Interactive College Website</h3>
+          <p>Modern responsive college landing page with dark theme, glassmorphism, animations, and custom AI-generated
+            imagery.</p>
+          <a href="pages/projects.html" class="project-link">View Details →</a>
+        </div>
+      </div>
+    </div>
+    <a href="pages/projects.html" class="btn-center reveal">View All Projects →</a>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section class="experience" id="experience">
+    <div class="section-label reveal">Journey</div>
+    <h2 class="section-title centered reveal">Experience &amp; <em>Education</em></h2>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2024 – Present</span>
+          <h3>Web Developer</h3>
+          <p class="timeline-org">Self-Employed / Freelance</p>
+          <p>Building full-stack web applications, REST APIs, and interactive frontends for various clients.
+            Specializing in modern JavaScript frameworks and responsive design.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2023 – 2024</span>
+          <h3>Open Source Contributor</h3>
+          <p class="timeline-org">GitHub Community</p>
+          <p>Contributing to open-source projects, collaborating with global developers, and improving codebases across
+            multiple repositories.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2022 – 2023</span>
+          <h3>Learning &amp; Development</h3>
+          <p class="timeline-org">Self-Study / Online Courses</p>
+          <p>Intensive learning in HTML, CSS, JavaScript, Python, and web development fundamentals. Completed multiple
+            certifications and built personal projects.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2021</span>
+          <h3>Secondary Education</h3>
+          <p class="timeline-org">Maharashtra State Board</p>
+          <p>Completed secondary education with focus on science and mathematics, building the analytical foundation for
+            a career in technology.</p>
+        </div>
+      </div>
+    </div>
+    <a href="pages/experience.html" class="btn-center reveal">Full Timeline →</a>
+  </section>
+
+  <!-- ── CONTACT TEASER ── -->
+  <section class="contact-teaser" id="contact">
+    <div class="contact-bg"><img src="assets/contact_bg.png" alt="" class="contact-bg-img" />
+      <div class="contact-overlay"></div>
+    </div>
+    <div class="contact-content reveal">
+      <div class="section-label">Let's Connect</div>
+      <h2 class="section-title">Have a project in<br><em>mind? Let's talk.</em></h2>
+      <p>I'm always open to discussing new opportunities, creative ideas, or ways to collaborate.</p>
+      <div class="contact-cta">
+        <a href="pages/contact.html" class="btn-primary">Start a Conversation</a>
+      </div>
+      <div class="social-links">
+        <a href="https://linkedin.com/in/siddharth-kadbhane-679809303" target="_blank" class="social-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com" target="_blank" class="social-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">SK<span class="dot">.</span></div>
+      <p class="footer-copy">© 2025 Siddharth Kadbhane. Crafted with ❤️ &amp; passion.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/projects.html">Projects</a>
+        <a href="pages/contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 3D Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

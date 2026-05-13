@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Siddharth Kadbhane</title>
+  <meta name="description" content="The full story of Siddharth Kadbhane — developer, creator, and innovator from India."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .page-hero { min-height: 55vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:120px 24px 80px; background: linear-gradient(135deg, var(--dark) 0%, var(--dark3) 100%); position:relative; overflow:hidden; }
+    .page-hero::before { content:''; position:absolute; inset:0; background: radial-gradient(ellipse at center, rgba(212,168,67,0.08) 0%, transparent 70%); }
+    .page-hero-content { position:relative; z-index:1; }
+    .page-hero h1 { font-size: clamp(2.5rem, 6vw, 5rem); font-weight:900; margin-bottom:16px; }
+    .page-hero p { color:var(--muted); font-size:1.1rem; max-width:600px; margin:0 auto; }
+    .about-full { padding:100px 60px; max-width:1200px; margin:0 auto; }
+    .about-full-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start; }
+    .about-story h2 { font-size:2rem; font-weight:800; margin-bottom:20px; }
+    .about-story p { color:var(--muted); line-height:1.85; margin-bottom:20px; }
+    .value-cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:48px; }
+    .value-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:28px; transition:var(--transition); }
+    .value-card:hover { border-color:rgba(212,168,67,0.4); transform:translateY(-4px); }
+    .value-card .icon { font-size:2rem; margin-bottom:12px; }
+    .value-card h3 { font-size:1rem; font-weight:700; margin-bottom:8px; }
+    .value-card p { font-size:0.88rem; color:var(--muted); line-height:1.6; }
+    .about-imgs { display:flex; flex-direction:column; gap:20px; }
+    .about-imgs img { border-radius:20px; object-fit:cover; box-shadow:0 20px 60px rgba(0,0,0,0.5); }
+    .about-imgs img:first-child { height:320px; }
+    .about-imgs img:last-child { height:240px; }
+    @media(max-width:900px){.about-full{padding:60px 24px;}.about-full-grid{grid-template-columns:1fr;gap:40px;}.value-cards{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-logo"><a href="../index.html">SK<span class="dot">.</span></a></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html" class="nav-link">Home</a></li>
+    <li><a href="about.html" class="nav-link active">About</a></li>
+    <li><a href="skills.html" class="nav-link">Skills</a></li>
+    <li><a href="projects.html" class="nav-link">Projects</a></li>
+    <li><a href="experience.html" class="nav-link">Experience</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+  </ul>
+  <a href="contact.html" class="btn-hire">Hire Me</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-content">
+    <div class="section-label reveal">My Story</div>
+    <h1 class="reveal">About <em>Me</em></h1>
+    <p class="reveal">A passionate developer from India, building the digital future one line of code at a time.</p>
+  </div>
+</section>
+
+<div class="about-full">
+  <div class="about-full-grid">
+    <div class="about-story">
+      <div class="section-label reveal">Who I Am</div>
+      <h2 class="reveal">Developer by Passion,<br><em>Creator by Heart</em></h2>
+      <p class="reveal">Hi! I'm Siddharth Kadbhane, a passionate web developer and creative technologist based in India. My journey into technology began with a simple curiosity — how do websites actually work? That question led me down a rabbit hole of HTML, CSS, JavaScript, and beyond.</p>
+      <p class="reveal">I believe in the power of technology to solve real-world problems. Whether it's crafting pixel-perfect interfaces or building robust backend systems, I approach every project with the same energy: curiosity, dedication, and a drive for excellence.</p>
+      <p class="reveal">When I'm not coding, you'll find me exploring nature, experimenting with photography, or learning something entirely new. I believe that diverse experiences make a better developer — someone who can empathize with users and design solutions that truly matter.</p>
+      <p class="reveal">I'm currently open to exciting opportunities in web development, UI/UX design, and software engineering. Let's build something amazing together!</p>
+      <div class="about-cta reveal" style="margin-top:32px;">
+        <a href="contact.html" class="btn-primary">Get In Touch</a>
+        <a href="../assets/resume.pdf" download class="btn-outline">Download CV</a>
+      </div>
+    </div>
+    <div>
+      <div class="about-imgs reveal">
+        <img src="../assets/photo1.jpg" alt="Siddharth outdoors"/>
+        <img src="../assets/photo2.jpg" alt="Siddharth in nature"/>
+      </div>
+    </div>
+  </div>
+  <div class="value-cards" style="margin-top:80px;">
+    <div class="value-card reveal"><div class="icon">🎯</div><h3>Goal-Oriented</h3><p>Every line of code I write has a purpose. I focus on outcomes and user value, not just technical complexity.</p></div>
+    <div class="value-card reveal"><div class="icon">📚</div><h3>Lifelong Learner</h3><p>Technology evolves fast and I love keeping up. From AI/ML to modern frameworks — I'm always expanding my skill set.</p></div>
+    <div class="value-card reveal"><div class="icon">🤝</div><h3>Collaborative Spirit</h3><p>The best products are built by teams. I value communication, feedback, and working together toward shared goals.</p></div>
+    <div class="value-card reveal"><div class="icon">✨</div><h3>Attention to Detail</h3><p>Design and code should both be beautiful. I care about the small things that make a big difference in user experience.</p></div>
+  </div>
+</div>
+
+<footer class="footer"><div class="footer-inner"><div class="footer-logo">SK<span class="dot">.</span></div><p class="footer-copy">© 2025 Siddharth Kadbhane</p><div class="footer-links"><a href="../index.html">Home</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div></div></footer>
+<script src="../script.js"></script>
+</body>
+</html>
